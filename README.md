@@ -2,7 +2,6 @@
 
 This repository contains the source code of **LakeRoute**, an adaptive routing mechanism that selects, for each request issued by the agents of an autonomous data lakehouse, the large language model (LLM) that best balances quality, latency and cost. It also contains the dataset and the benchmark results used in the accompanying article:
 
-> R. C. Necula, S.-V. Oprea, A. Bâra, A.-R. Bologa. *LakeRoute: An Adaptive LLM Routing Mechanism for Cost Optimization in Autonomous Data Lakehouses.* (manuscript under review)
 
 ## Repository structure
 
