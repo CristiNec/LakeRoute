@@ -14,6 +14,10 @@ results/                         raw and aggregated results of the benchmark run
 requirements.txt                 Python dependencies
 ```
 
+# Data sources
+Mendeley Data, 2025, Dataset https://data.mendeley.com/datasets/ktbthg777x/2
+Please see the data sources uploaded in data folder
+
 ## The mechanism
 
 LakeRoute characterizes every agent task by an attribute vector (complexity, required precision, latency class, expected input and output tokens, structured-output flag) and every model by a cost vector (relative compute, latency, quality, memory and price per 1,000 tokens). For a task *t*, the router selects among the models whose quality meets the precision requirement of the task the one that minimizes the composite score
@@ -77,4 +81,4 @@ Costs of the local models are allocated virtual-machine costs at full utilizatio
 
 ## License
 
-[TO BE COMPLETED BY THE AUTHORS]
+[No license]
