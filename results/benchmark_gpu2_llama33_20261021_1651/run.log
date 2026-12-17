@@ -1,0 +1,21 @@
+Set de date: fraud_detection_dataset (bronze (Spark)), 100000 randuri, 17 coloane, exemple=real
+Adevar-teren: tinta=is_fraud ids=['ip_address', 'transaction_id'] timestamp=['timestamp'] numerice=3 semantic=euristic
+Modele: ['llama3.3']
+Sarcini: ['catalog_column_simple', 'catalog_batch', 'dq_rules_proposal', 'analysis_proposal', 'enrichment_proposal', 'ml_strategy_complex', 'schema_analysis', 'analysis_interpret', 'dq_report']
+Repetari: 5
+Director: results/benchmark_gpu2_llama33_20261021_1651
+
+=== Model: llama3.3 (LOCAL_HEAVY) ===
+  cold start: 15303 ms
+  catalog_column_simple    ok=5/5  lat=6357 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=23215 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=34081 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=81478 ms  sem=0.94
+  enrichment_proposal      ok=5/5  lat=37556 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=8670 ms  sem=0.96
+  schema_analysis          ok=5/5  lat=7804 ms  sem=0.84
+  analysis_interpret       ok=5/5  lat=10600 ms  sem=1.00
+  dq_report                ok=5/5  lat=11177 ms  sem=1.00
+
+Gata. Rezultate in results/benchmark_gpu2_llama33_20261021_1651
+  summary.md  summary_model.csv  summary_model_task.csv  strategy_simulation.csv  dataset_profile.json  raw_calls.csv

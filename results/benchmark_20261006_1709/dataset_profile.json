@@ -1,0 +1,200 @@
+{
+  "table": "fraud_detection_dataset",
+  "source": "bronze (Spark)",
+  "n_rows": 100000,
+  "samples_mode": "real",
+  "columns": {
+    "transaction_id": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 100000
+    },
+    "timestamp": {
+      "dtype": "TimestampType",
+      "null_pct": 0.0,
+      "distinct": 99854
+    },
+    "customer_id": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 63230
+    },
+    "card_id": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 78723
+    },
+    "device_id": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 75519
+    },
+    "ip_address": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 99802
+    },
+    "merchant_id": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 19470
+    },
+    "merchant_category": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 11
+    },
+    "merchant_country": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 10
+    },
+    "merchant_city": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 13057
+    },
+    "merchant_latitude": {
+      "dtype": "DoubleType",
+      "null_pct": 0.0,
+      "distinct": 19466,
+      "min": -59.9951,
+      "max": 69.9927,
+      "avg": 5.1876
+    },
+    "merchant_longitude": {
+      "dtype": "DoubleType",
+      "null_pct": 0.0,
+      "distinct": 19466,
+      "min": -179.9925,
+      "max": 179.9739,
+      "avg": 0.955
+    },
+    "transaction_type": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 2
+    },
+    "amount": {
+      "dtype": "DoubleType",
+      "null_pct": 0.0,
+      "distinct": 14991,
+      "min": 1.0,
+      "max": 5000.0,
+      "avg": 38.3026
+    },
+    "currency": {
+      "dtype": "StringType",
+      "null_pct": 0.0,
+      "distinct": 1
+    },
+    "is_fraud": {
+      "dtype": "LongType",
+      "null_pct": 0.0,
+      "distinct": 2,
+      "min": 0.0,
+      "max": 1.0,
+      "avg": 0.0015
+    },
+    "fraud_type": {
+      "dtype": "StringType",
+      "null_pct": 99.85,
+      "distinct": 4
+    }
+  },
+  "target": "is_fraud",
+  "ids": [
+    "ip_address",
+    "transaction_id"
+  ],
+  "timestamps": [
+    "timestamp"
+  ],
+  "semantic_source": "euristic",
+  "semantic_expected": {
+    "transaction_id": [
+      "id"
+    ],
+    "timestamp": [
+      "date"
+    ],
+    "customer_id": [
+      "category",
+      "id",
+      "other"
+    ],
+    "card_id": [
+      "category",
+      "id",
+      "other"
+    ],
+    "device_id": [
+      "category",
+      "id",
+      "other"
+    ],
+    "ip_address": [
+      "contact",
+      "id",
+      "location",
+      "other"
+    ],
+    "merchant_id": [
+      "category",
+      "id",
+      "other"
+    ],
+    "merchant_category": [
+      "category",
+      "other",
+      "text"
+    ],
+    "merchant_country": [
+      "category",
+      "location"
+    ],
+    "merchant_city": [
+      "category",
+      "location"
+    ],
+    "merchant_latitude": [
+      "amount",
+      "location",
+      "other",
+      "score"
+    ],
+    "merchant_longitude": [
+      "amount",
+      "location",
+      "other",
+      "score"
+    ],
+    "transaction_type": [
+      "category",
+      "other",
+      "text"
+    ],
+    "amount": [
+      "amount"
+    ],
+    "currency": [
+      "category",
+      "other",
+      "text"
+    ],
+    "is_fraud": [
+      "flag"
+    ],
+    "fraud_type": [
+      "category",
+      "other",
+      "text"
+    ]
+  },
+  "numeric_truth": [
+    "amount",
+    "merchant_latitude",
+    "merchant_longitude"
+  ],
+  "group_col": "merchant_category"
+}

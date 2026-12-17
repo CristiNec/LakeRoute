@@ -1,0 +1,2 @@
+model,tier,tasks,success_rate,json_lenient,schema_ok,semantic,q_router,lat_mean_ms,lat_std_ms,lat_p95_ms,tokens_per_s,cost_usd_per_1000_calls,cold_start_ms
+llama3.3,LOCAL_HEAVY,9,1.0,1,1,0.9709126984126984,0.8568161522633745,24548.60714786667,922.5940026232131,25935.738243222215,11.078560356408584,27.2762301642963,15303.396701000025

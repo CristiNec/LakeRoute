@@ -1,0 +1,93 @@
+Set de date: fraud_detection_dataset (bronze (Spark)), 100000 randuri, 17 coloane, exemple=real
+Adevar-teren: tinta=is_fraud ids=['ip_address', 'transaction_id'] timestamp=['timestamp'] numerice=3 semantic=euristic
+Modele: ['llama3.1', 'cohere.command-a-03-2025', 'google.gemini-2.5-flash', 'google.gemini-2.5-pro', 'meta.llama-3.3-70b-instruct', 'openai.gpt-oss-120b', 'xai.grok-4.7']
+Sarcini: ['catalog_column_simple', 'catalog_batch', 'dq_rules_proposal', 'analysis_proposal', 'enrichment_proposal', 'ml_strategy_complex', 'schema_analysis', 'analysis_interpret', 'dq_report']
+Repetari: 5
+Director: results/benchmark_20261006_1709
+
+=== Model: llama3.1 (LOCAL_FAST) ===
+  cold start: 19277 ms
+  catalog_column_simple    ok=5/5  lat=10378 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=57810 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=48567 ms  sem=0.80
+  analysis_proposal        ok=5/5  lat=141752 ms  sem=0.00
+  enrichment_proposal      ok=5/5  lat=68679 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=12983 ms  sem=1.00
+  schema_analysis          ok=5/5  lat=13978 ms  sem=0.54
+  analysis_interpret       ok=5/5  lat=21611 ms  sem=1.00
+  dq_report                ok=5/5  lat=34808 ms  sem=1.00
+
+=== Model: cohere.command-a-03-2025 (CLOUD) ===
+  cold start: 2069 ms
+  catalog_column_simple    ok=5/5  lat=2061 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=12359 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=10822 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=16336 ms  sem=1.00
+  enrichment_proposal      ok=5/5  lat=10346 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=3342 ms  sem=1.00
+  schema_analysis          ok=5/5  lat=3159 ms  sem=0.83
+  analysis_interpret       ok=5/5  lat=2954 ms  sem=1.00
+  dq_report                ok=5/5  lat=7098 ms  sem=1.00
+
+=== Model: google.gemini-2.5-flash (CLOUD) ===
+  cold start: 2311 ms
+  catalog_column_simple    ok=5/5  lat=2284 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=7725 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=16983 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=17596 ms  sem=0.77
+  enrichment_proposal      ok=5/5  lat=16123 ms  sem=0.83
+  ml_strategy_complex      ok=5/5  lat=11080 ms  sem=1.00
+  schema_analysis          ok=5/5  lat=3199 ms  sem=0.86
+  analysis_interpret       ok=5/5  lat=4460 ms  sem=1.00
+  dq_report                ok=5/5  lat=7187 ms  sem=1.00
+
+=== Model: google.gemini-2.5-pro (CLOUD) ===
+  cold start: 7288 ms
+  catalog_column_simple    ok=5/5  lat=6849 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=15431 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=44548 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=36452 ms  sem=0.72
+  enrichment_proposal      ok=5/5  lat=29237 ms  sem=0.97
+  ml_strategy_complex      ok=5/5  lat=19117 ms  sem=0.89
+  schema_analysis          ok=5/5  lat=10007 ms  sem=0.86
+  analysis_interpret       ok=5/5  lat=12511 ms  sem=1.00
+  dq_report                ok=5/5  lat=16573 ms  sem=1.00
+
+=== Model: meta.llama-3.3-70b-instruct (CLOUD) ===
+  cold start: 1172 ms
+  catalog_column_simple    ok=5/5  lat=1186 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=3884 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=5817 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=18276 ms  sem=0.87
+  enrichment_proposal      ok=5/5  lat=6308 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=1137 ms  sem=0.96
+  schema_analysis          ok=5/5  lat=1745 ms  sem=0.83
+  analysis_interpret       ok=5/5  lat=2130 ms  sem=1.00
+  dq_report                ok=5/5  lat=1668 ms  sem=0.85
+
+=== Model: openai.gpt-oss-120b (CLOUD) ===
+  cold start: 1033 ms
+  catalog_column_simple    ok=5/5  lat=906 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=3685 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=6051 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=5518 ms  sem=0.97
+  enrichment_proposal      ok=5/5  lat=4184 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=1980 ms  sem=1.00
+  schema_analysis          ok=5/5  lat=1925 ms  sem=0.88
+  analysis_interpret       ok=5/5  lat=984 ms  sem=1.00
+  dq_report                ok=5/5  lat=1364 ms  sem=1.00
+
+=== Model: xai.grok-4.7 (CLOUD) ===
+  cold start: 6663 ms
+  catalog_column_simple    ok=5/5  lat=6495 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=24784 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=34480 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=48652 ms  sem=0.86
+  enrichment_proposal      ok=5/5  lat=32558 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=11736 ms  sem=1.00
+  schema_analysis          ok=5/5  lat=20937 ms  sem=0.87
+  analysis_interpret       ok=5/5  lat=4829 ms  sem=0.88
+  dq_report                ok=5/5  lat=7480 ms  sem=1.00
+
+Gata. Rezultate in results/benchmark_20261006_1709
+  summary.md  summary_model.csv  summary_model_task.csv  strategy_simulation.csv  dataset_profile.json  raw_calls.csv

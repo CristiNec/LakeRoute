@@ -1,0 +1,5 @@
+strategy,tasks_covered,tasks_missing,semantic_mean,schema_ok_mean,latency_total_s,cost_usd_total,cloud_calls,models_used
+STATIC,2,"catalog_column_simple,catalog_batch,dq_rules_proposal,analysis_proposal,schema_analysis,analysis_interpret,dq_report",0.9821428571428572,1,46.225212383599995,0.051361347092888886,0,llama3.3
+COST_AWARE (modele masurate),9,,0.9709126984126984,1,220.93746433080005,0.2454860714786667,0,llama3.3
+CASCADE (simulat),9,,0.9709126984126984,1,220.93746433080005,0.2454860714786667,0,llama3.3
+toate pe llama3.3,9,,0.9709126984126984,1,220.93746433080005,0.2454860714786667,0,llama3.3

@@ -1,0 +1,11 @@
+strategy,tasks_covered,tasks_missing,semantic_mean,schema_ok_mean,latency_total_s,cost_usd_total,cloud_calls,models_used
+STATIC,7,"enrichment_proposal,ml_strategy_complex",0.7634285714285715,0.8,328.9048867383972,0.029193938165960987,0,llama3.1
+COST_AWARE (modele masurate),9,,0.9827513227513227,1,26.598386502600626,0.00446433,9,openai.gpt-oss-120b
+CASCADE (simulat),9,,0.9764550264550265,1,83.39743382400192,0.005392989999999999,9,"google.gemini-2.5-flash,meta.llama-3.3-70b-instruct,openai.gpt-oss-120b"
+toate pe cohere.command-a-03-2025,9,,0.9811640211640211,1,68.47650790739863,0.036009479999999996,9,cohere.command-a-03-2025
+toate pe google.gemini-2.5-flash,9,,0.9406084656084656,1,86.63716260840447,0.0132011,9,google.gemini-2.5-flash
+toate pe google.gemini-2.5-pro,9,,0.9373039923039923,1,190.72583641600212,0.057044750000000005,9,google.gemini-2.5-pro
+toate pe llama3.1,9,,0.8160000000000001,0.8444444444444444,410.56662606399476,0.036442318669022714,0,llama3.1
+toate pe meta.llama-3.3-70b-instruct,9,,0.946058201058201,1,42.15157361920137,0.00394524,9,meta.llama-3.3-70b-instruct
+toate pe openai.gpt-oss-120b,9,,0.9827513227513227,1,26.598386502600626,0.00446433,9,openai.gpt-oss-120b
+toate pe xai.grok-4.7,9,,0.957281746031746,1,191.9507617351992,0.0521648,9,xai.grok-4.7

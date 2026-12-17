@@ -1,0 +1,22 @@
+Set de date: fraud_detection_dataset (bronze (Spark)), 100000 randuri, 17 coloane, exemple=real
+Adevar-teren: tinta=is_fraud ids=['ip_address', 'transaction_id'] timestamp=['timestamp'] numerice=3 semantic=euristic
+Modele: ['llama3.3']
+Sarcini: ['catalog_column_simple', 'catalog_batch', 'dq_rules_proposal', 'analysis_proposal', 'enrichment_proposal', 'ml_strategy_complex', 'schema_analysis', 'analysis_interpret', 'dq_report']
+Repetari: 5
+Director: results/benchmark_gpu_llama33_20261020_1858
+
+=== Model: llama3.3 (LOCAL_HEAVY) ===
+  cold start: 21158 ms
+  catalog_column_simple    ok=5/5  lat=19090 ms  sem=1.00
+  catalog_batch            ok=5/5  lat=70382 ms  sem=1.00
+  dq_rules_proposal        ok=5/5  lat=104036 ms  sem=1.00
+  analysis_proposal        ok=5/5  lat=260743 ms  sem=0.81
+  enrichment_proposal      ok=5/5  lat=116858 ms  sem=1.00
+  ml_strategy_complex      ok=5/5  lat=24895 ms  sem=0.96
+  schema_analysis          ok=5/5  lat=23036 ms  sem=0.84
+  analysis_interpret       ok=5/5  lat=32026 ms  sem=0.94
+  dq_report                ok=5/5  lat=35261 ms  sem=1.00
+Combinat cu results/benchmark_gpu_full_20261020_1456: pastrate 315 apeluri pentru modelele ['cohere.command-a-03-2025', 'google.gemini-2.5-flash', 'google.gemini-2.5-pro', 'llama3.1', 'meta.llama-3.3-70b-instruct', 'openai.gpt-oss-120b', 'xai.grok-4.7']; re-rulate: ['llama3.3']
+
+Gata. Rezultate in results/benchmark_gpu_llama33_20261020_1858
+  summary.md  summary_model.csv  summary_model_task.csv  strategy_simulation.csv  dataset_profile.json  raw_calls.csv

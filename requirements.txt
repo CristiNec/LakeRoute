@@ -1,0 +1,16 @@
+# LakeRoute router
+langchain-core>=0.3
+langchain-ollama>=0.2
+python-dotenv>=1.0
+loguru>=0.7
+
+# external models through OCI Generative AI (optional)
+langchain-oci
+oci
+
+# benchmark
+pandas>=2.0
+
+# optional: read the data from a Delta Lake Bronze table (--source bronze)
+# pyspark==3.5.8
+# delta-spark==3.3.2
